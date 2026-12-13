@@ -1,10 +1,16 @@
-import { awscdk } from 'projen';
+import { awscdk, github, javascript } from 'projen';
 const project = new awscdk.AwsCdkConstructLibrary({
   author: 'Kazuho CryerShinozuka',
   authorAddress: 'malaysia.cryer@gmail.com',
   cdkVersion: '2.185.0',
   defaultReleaseBranch: 'main',
-  jsiiVersion: '~5.5.0',
+  packageManager: javascript.NodePackageManager.YARN_CLASSIC,
+  githubOptions: {
+    pullRequestLintOptions: {
+      trigger: github.PullRequestLintTrigger.PULL_REQUEST,
+    },
+  },
+  jsiiVersion: '~6.0.0',
   name: 'cdk-vpc-endpoint-with-private-ip',
   projenrcTs: true,
   repositoryUrl: 'https://github.com/badmintoncryer/cdk-vpc-endpoint-with-private-ip.git',
@@ -20,10 +26,10 @@ const project = new awscdk.AwsCdkConstructLibrary({
   releaseToNpm: true,
   packageName: 'cdk-vpc-endpoint-with-private-ip',
   npmTrustedPublishing: true,
-  workflowNodeVersion: '24',
+  workflowNodeVersion: '26',
   publishToPypi: {
     distName: 'cdk-vpc-endpoint-with-private-ip',
-    module: 'cdk-vpc-endpoint-with-private-ip',
+    module: 'cdk_vpc_endpoint_with_private_ip',
     trustedPublishing: true,
   },
 });

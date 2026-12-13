@@ -4,6 +4,8 @@
 
 ### InterfaceVpcEndpointWithPrivateIp <a name="InterfaceVpcEndpointWithPrivateIp" id="cdk-vpc-endpoint-with-private-ip.InterfaceVpcEndpointWithPrivateIp"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.aws_ec2.IVpcEndpoint, aws-cdk-lib.aws_ec2.IInterfaceVpcEndpoint, aws-cdk-lib.aws_ec2.IConnectable
+
 CDK construct for an Interface VPC Endpoint with private IPs.
 
 #### Initializers <a name="Initializers" id="cdk-vpc-endpoint-with-private-ip.InterfaceVpcEndpointWithPrivateIp.Initializer"></a>
